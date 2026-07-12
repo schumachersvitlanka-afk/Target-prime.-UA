@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<template id="__bundler_thumbnail" data-bg-color="#F6F5E8">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <rect width="100" height="100" fill="#F6F5E8"/>
+    <text x="50" y="58" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="16" fill="#7F0713" text-anchor="middle">Target Prime</text>
+  </svg>
+</template>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <link rel="stylesheet" href="_ds/svitlana-schumacher-design-system-9bf83150-086f-4578-b3b3-29ded857e620/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/svitlana-schumacher-design-system-9bf83150-086f-4578-b3b3-29ded857e620/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/svitlana-schumacher-design-system-9bf83150-086f-4578-b3b3-29ded857e620/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/svitlana-schumacher-design-system-9bf83150-086f-4578-b3b3-29ded857e620/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/svitlana-schumacher-design-system-9bf83150-086f-4578-b3b3-29ded857e620/styles.css">
+  <script src="_ds/svitlana-schumacher-design-system-9bf83150-086f-4578-b3b3-29ded857e620/_ds_bundle.js"></script>
+  <style>
+    body { margin: 0; background: var(--cream); }
+    a { color: var(--burgundy); text-decoration: none; }
+    a:hover { color: var(--burgundy-dark); }
+    * { box-sizing: border-box; }
+  </style>
+</helmet>
+
+<div style="{{S.page}}">
+
+  <!-- top control bar -->
+  <div style="{{S.topbar}}">
+    <div style="{{S.wordmark}}">Target Prime</div>
+    <div style="{{S.deviceToggle}}">
+      <div onClick="{{setDesktop}}" style="{{S.toggleBtnDesktop}}">Desktop</div>
+      <div onClick="{{setMobile}}" style="{{S.toggleBtnMobile}}">Mobile</div>
+    </div>
+  </div>
+
+  <div style="{{S.frame}}">
+
+    <!-- 1. HERO -->
+    <section data-screen-label="Hero" style="{{S.hero}}">
+      <div style="{{S.heroText}}">
+        <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.Badge" hint-size="auto,28px" tone="outline">Онлайн-курс Target Prime Beginner</x-import>
+        <h1 style="{{S.heroTitle}}">Професія таргетолога з нуля — під керівництвом того, хто веде її прямо зараз</h1>
+        <p style="{{S.heroSubtitle}}">Не просто уроки в записі, а система практикуючого таргетолога, яка щодня перевіряється на реальних бюджетах</p>
+        <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.Button" hint-size="auto,52px" variant="primary" style="{{S.heroBtn}}" onClick="{{goTelegram}}">Написати в Telegram</x-import>
+        <div style="{{S.heroMeta}}">10 модулів · 63 уроки · перші клієнти вже під час навчання</div>
+      </div>
+      <div style="{{S.heroImageWrap}}">
+        <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="hero-portrait" shape="rounded" radius="20" src="assets/hero-portrait.jpeg" placeholder="Твоє фото" hint-size="100%,100%" style="{{S.heroImage}}"></x-import>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section data-screen-label="Про мене" style="{{S.about}}">
+      <div style="{{S.aboutImageWrap}}">
+        <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="about-portrait" shape="rounded" radius="20" src="assets/about-portrait.jpeg" placeholder="Твоє фото" hint-size="100%,100%" style="{{S.aboutImage}}"></x-import>
+      </div>
+      <div style="{{S.aboutText}}">
+        <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.SectionHeader" hint-size="auto,auto" eyebrow="Наставник" title="Хто буде навчати" align="left" tone="light"></x-import>
+        <p style="{{S.bodyText}}">Мене звати Світлана, я на ринку таргету 4 роки. За цей час — понад 100 проєктів, серед них кейс, який приніс клієнту понад $500 000 за рік співпраці, і бюджет у $50 000 на місяць під моїм керуванням.</p>
+        <p style="{{S.bodyText}}">Але головне не в цифрах з минулого. Я досі веду в середньому 10 проєктів одночасно — просто зараз, поки ти читаєш цей текст. У мене є власна команда: 2 помічниці, асистент, монтажер, дизайнер.</p>
+        <p style="{{S.bodyTextAccent}}">Це означає одне: усе, чого я навчаю, — не архів знань трирічної давності. Це те, що працює в моїх рекламних кабінетах сьогодні.</p>
+        <div style="{{S.statRow}}">
+          <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.StatBlock" hint-size="auto,auto" value="4 роки" label="в таргеті" tone="light"></x-import>
+          <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.StatBlock" hint-size="auto,auto" value="100+" label="проєктів" tone="light"></x-import>
+          <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.StatBlock" hint-size="auto,auto" value="10" label="проєктів зараз" tone="light"></x-import>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PAIN POINTS (inverse) -->
+    <section data-screen-label="Болі аудиторії" style="{{S.pain}}">
+      <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.SectionHeader" hint-size="auto,auto" title="Впізнаєш себе?" align="center" tone="dark"></x-import>
+      <div style="{{S.painList}}">
+        <sc-for list="{{painPoints}}" as="p" hint-placeholder-count="5">
+          <div style="{{S.painItem}}">{{p}}</div>
+        </sc-for>
+      </div>
+    </section>
+
+    <!-- 4. КОМУ ПІДХОДИТЬ -->
+    <section data-screen-label="Кому підходить" style="{{S.fit}}">
+      <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.SectionHeader" hint-size="auto,auto" title="Цей курс для тебе, якщо ти..." align="center" tone="light"></x-import>
+      <div style="{{S.fitGrid}}">
+        <sc-for list="{{fitCards}}" as="f" hint-placeholder-count="3">
+          <div style="{{S.fitCard}}">
+            <div style="{{S.fitCardTitle}}">{{f.title}}</div>
+            <div style="{{S.fitCardText}}">{{f.text}}</div>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <!-- 5. PROGRAM -->
+    <section data-screen-label="Програма" style="{{S.program}}">
+      <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.SectionHeader" hint-size="auto,auto" eyebrow="Програма" title="10 модулів, 63 уроки" subtitle="Від першого кроку в професію до стабільного потоку клієнтів" align="left" tone="light"></x-import>
+      <div style="{{S.moduleList}}">
+        <sc-for list="{{modules}}" as="m" hint-placeholder-count="10">
+          <div style="{{S.moduleRow}}" onClick="{{toggleModule}}" data-idx="{{$index}}">
+            <div style="{{S.moduleHead}}">
+              <div style="{{S.moduleNum}}">{{m.numLabel}}</div>
+              <div style="{{S.moduleTitle}}">{{m.title}}</div>
+              <div style="{{S.moduleLessons}}">{{m.lessonsLabel}}</div>
+              <div style="{{S.moduleChevron}}">{{m.chevron}}</div>
+            </div>
+            <sc-if value="{{m.open}}" hint-placeholder-val="{{false}}">
+              <div style="{{S.moduleBody}}">{{m.desc}}</div>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <!-- 6. CASES -->
+    <section data-screen-label="Кейси учениць" style="{{S.cases}}">
+      <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.SectionHeader" hint-size="auto,auto" eyebrow="Соціальний доказ" title="За кожною цифрою — реальна людина і реальний кабінет" subtitle="Натискай на кейс — і потрапиш прямо в Instagram-пост з деталями" align="left" tone="light"></x-import>
+      <div style="{{S.caseGrid}}">
+        <sc-for list="{{visibleCases}}" as="c" hint-placeholder-count="8">
+          <a href="{{c.link}}" target="_blank" rel="noopener" style="{{S.caseCard}}">
+            <div style="{{S.caseCardStat}}">{{c.stat}}</div>
+            <div style="{{S.caseCardName}}">{{c.name}}</div>
+            <div style="{{S.caseCardIg}}">Instagram ↗</div>
+          </a>
+        </sc-for>
+      </div>
+      <sc-if value="{{hasMoreCases}}" hint-placeholder-val="{{true}}">
+        <div style="{{S.showMoreWrap}}">
+          <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.Button" hint-size="auto,44px" variant="outline" onClick="{{toggleCases}}">{{casesToggleLabel}}</x-import>
+        </div>
+      </sc-if>
+    </section>
+
+    <!-- repeat CTA -->
+    <div style="{{S.midCta}}">
+      <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.Button" hint-size="auto,52px" variant="primary" onClick="{{goTelegram}}">Написати в Telegram</x-import>
+    </div>
+
+    <!-- 7. PRICING (inverse) -->
+    <section data-screen-label="Тарифи" style="{{S.pricing}}">
+      <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.SectionHeader" hint-size="auto,auto" title="Обери формат навчання" align="center" tone="dark"></x-import>
+      <div style="{{S.pricingGrid}}">
+        <div style="{{S.priceCard}}">
+          <div style="{{S.priceName}}">Самостійний</div>
+          <div style="{{S.priceValue}}">$399</div>
+          <div style="{{S.priceDesc}}">Доступ до всіх 10 модулів і навчальних матеріалів. Проходь у своєму темпі — курс залишається доступним рік. Розрахований на 3 місяці в комфортному ритмі.</div>
+          <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.Button" hint-size="100%,48px" variant="outline" style="{{S.priceBtnOutline}}" onClick="{{goTelegram}}">Забронювати місце</x-import>
+        </div>
+        <div style="{{S.priceCardFeatured}}">
+          <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.Badge" hint-size="auto,26px" tone="inverse">Тільки 10 місць</x-import>
+          <div style="{{S.priceNameFeatured}}">З куратором</div>
+          <div style="{{S.priceValueFeatured}}">$649</div>
+          <div style="{{S.priceDescFeatured}}">Все з тарифу «Самостійний», плюс перевірка кожного домашнього завдання куратором, щотижневий Zoom з розбором питань і активний чат з куратором на весь курс. Темп — 2,5 місяці.</div>
+          <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.Button" hint-size="100%,48px" variant="inverse" style="{{S.priceBtnInverse}}" onClick="{{goTelegram}}">Забронювати місце</x-import>
+        </div>
+      </div>
+      <div style="{{S.pricingFooter}}">Старт потоку — 26.10 · Доступна оплата частинами через Monobank (до 3 платежів) · Доступ до уроків — 1 рік</div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section data-screen-label="FAQ" style="{{S.faq}}">
+      <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.SectionHeader" hint-size="auto,auto" title="Питання, які виникають найчастіше" align="left" tone="light"></x-import>
+      <div style="{{S.faqList}}">
+        <sc-for list="{{faqItems}}" as="q" hint-placeholder-count="7">
+          <div style="{{S.faqRow}}" onClick="{{toggleFaq}}" data-idx="{{$index}}">
+            <div style="{{S.faqQ}}">
+              <div>{{q.q}}</div>
+              <div style="{{S.faqChevron}}">{{q.chevron}}</div>
+            </div>
+            <sc-if value="{{q.open}}" hint-placeholder-val="{{false}}">
+              <div style="{{S.faqA}}">{{q.a}}</div>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <!-- 9. FINAL CTA (inverse) -->
+    <section data-screen-label="Фінальний CTA" style="{{S.finalCta}}">
+      <div style="{{S.finalCtaBgWrap}}">
+        <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="cta-bg" shape="rect" src="assets/final-cta-portrait.jpeg" placeholder="Фонове фото" hint-size="100%,100%" style="background: linear-gradient(180deg, #c1672a, #28211a)"></x-import>
+      </div>
+      <div style="{{S.finalCtaOverlay}}"></div>
+      <div style="{{S.finalCtaContent}}">
+        <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.SectionHeader" hint-size="auto,auto" title="Хочеш опанувати одну з найбільш затребуваних онлайн професій?" subtitle="Приєднуйся до курсу і виходь за 1000$ заробітку вже в перші 6 місяців роботи" align="center" tone="dark"></x-import>
+        <x-import component-from-global-scope="SvitlanaSchumacherDesignSystem_9bf831.Button" hint-size="auto,52px" variant="inverse" onClick="{{goTelegram}}">Написати в Telegram</x-import>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="{{S.footer}}">
+      <div style="{{S.footerWordmark}}">Target Prime</div>
+      <div style="{{S.footerLinks}}">
+        <a href="{{telegramUrl}}" target="_blank" rel="noopener" style="{{S.footerLink}}">Telegram</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" style="{{S.footerLink}}">Instagram</a>
+      </div>
+      <div style="{{S.footerLegal}}">ФОП Шумахер Світлана Валеріївна · РНОКПП 3365002945 · 2 група ЄП</div>
+    </footer>
+
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+
+class Component extends DCLogic {
+  state = {
+    isMobile: false,
+    showAllCases: false,
+    openModules: { 0: true, 1: true, 2: true },
+    openFaq: {}
+  };
+
+  telegramUrl = 'https://t.me/svitlana_schumacher';
+
+  painPoints = [
+    'Хочеш нову професію, але не знаєш, з чого почати',
+    'Дивилась безкоштовні уроки на YouTube, а в голові — каша замість системи',
+    'Боїшся, що без досвіду і портфоліо тебе ніхто не найме',
+    'Не розумієш, скільки реально можна заробляти і чи варто вкладати час',
+    'Мрієш працювати з будь-якої точки світу, але не знаєш, як це влаштувати технічно'
+  ];
+
+  fitCardsData = [
+    { title: 'Новачок', text: 'Хочеш освоїти нову професію з нуля за 2,5-3 місяці і почати заробляти, не маючи досвіду' },
+    { title: 'Вже щось пробувала', text: 'Проходила курси чи дивилась YouTube, але знання не склались у систему, яка дає результат' },
+    { title: 'Хочеш свободу', text: 'Мрієш працювати віддалено, самостійно обирати клієнтів і будувати графік під себе' }
+  ];
+
+  modulesData = [
+    { title: 'Точка входу', lessons: 4, desc: 'Що таке професія, як побудований курс, пошук перших клієнтів з дня 1' },
+    { title: 'Технічний старт', lessons: 4, desc: 'Бізнес-сторінка, рекламний кабінет, Бізнес-менеджер, безпечна передача доступів' },
+    { title: 'Стратегічне мислення', lessons: 9, desc: 'Аудиторії, психологія покупки, розвідка ніші, побудова стратегії' },
+    { title: 'Воронки та точки конверсії', lessons: 6, desc: 'Сайт, лід-форми, квізи, чат-боти' },
+    { title: 'Крео, що працює', lessons: 6, desc: 'Основи дизайну, Canva/Figma, відеокреативи на телефон, тексти, що продають' },
+    { title: 'Instagram таргетолога', lessons: 4, desc: 'Блог з перших днів навчання, контент, який працює на довіру' },
+    { title: 'Технічний запуск', lessons: 12, desc: 'Піксель, Conversion API, цілі, бюджет, 5 практичних запусків кампаній, нюанси ЄС/США' },
+    { title: 'Ведення та масштабування', lessons: 6, desc: 'Тестування гіпотез, аналіз, оптимізація, масштабування, звітність' },
+    { title: 'Безпека та відповідність правилам', lessons: 3, desc: 'Правила Facebook, профілактика і дії при блокуванні' },
+    { title: 'Бізнес таргетолога', lessons: 9, desc: 'Перемовини з клієнтом, бриф, заперечення, перший заробіток, довгострокові клієнти' }
+  ];
+
+  casesData = [
+    { name: 'Влада', stat: '6 000$ за навчання', link: 'https://www.instagram.com/p/DZxKSz3CI7K/', featured: true },
+    { name: 'Аня', stat: '4 400$ за навчання', link: 'https://www.instagram.com/p/DSkNP3liKLj/', featured: true },
+    { name: 'Стася', stat: 'Дохід 3 700€', link: 'https://www.instagram.com/p/DZpKdeiCKuh/', featured: true },
+    { name: 'Віка', stat: '2 800$ під час навчання', link: 'https://www.instagram.com/p/DZZVujoiGAa/', featured: true },
+    { name: 'Влада', stat: '3 200$ за навчання', link: 'https://www.instagram.com/p/DU0dADOCMFq/', featured: true },
+    { name: 'Віка', stat: 'Стабільні 2 000€/міс', link: 'https://www.instagram.com/p/DWRPJxIiKw2/', featured: true },
+    { name: 'Катя', stat: '1500-2000$/міс за 2 потоки', link: 'https://www.instagram.com/p/DZfDnBXiLPX/', featured: true },
+    { name: 'Даша', stat: 'З 1 800$ до 3 000$ + команда', link: 'https://www.instagram.com/p/DZXgOrXCI_8/', featured: true },
+    { name: 'Настя', stat: '2 нових клієнти за навчання', link: 'https://www.instagram.com/p/DWVmfueCLPd/', featured: false },
+    { name: 'Віталія', stat: 'Повне завантаження за 3 тижні', link: 'https://www.instagram.com/p/DWWN_N_CNFv/', featured: false },
+    { name: 'Марія', stat: 'З нуля → 1 100€', link: 'https://www.instagram.com/p/DUQeQnTiNZP/', featured: false },
+    { name: 'Катя', stat: 'Перша 1 000$', link: 'https://www.instagram.com/p/DSz9tCtiILz/', featured: false },
+    { name: 'Іра', stat: '850$ з нуля', link: 'https://www.instagram.com/p/DTNBuBSiHrM/', featured: false },
+    { name: 'Стася', stat: 'З 300€ на 2 000€', link: 'https://www.instagram.com/p/DUXrNGrCCe1/', featured: false },
+    { name: 'Ліна', stat: 'Клієнт з чеком 2 500€', link: 'https://www.instagram.com/reel/DWZDiImCCOU/', featured: false }
+  ];
+
+  faqData = [
+    { q: 'Скільки часу потрібно приділяти навчанню?', a: 'З куратором курс розрахований на 2,5 місяці в інтенсивному темпі. Самостійно можна проходити повільніше — до 3 місяців у комфортному ритмі. Доступ до уроків залишається на рік.' },
+    { q: 'У мене немає жодного досвіду. Це підійде?', a: 'Так. Курс побудований з нуля: перший модуль пояснює саму професію, а другий одразу веде через технічне налаштування кабінету крок за кроком.' },
+    { q: 'Чи гарантуєте ви клієнтів чи дохід?', a: 'Ні — і будь-хто, хто обіцяє гарантований дохід, лукавить. Що я даю — робочу систему пошуку клієнтів (модуль 10) і реальні навички. Результат залежить від твоєї практики під час курсу.' },
+    { q: 'Чим відрізняються тарифи?', a: 'Самостійний — доступ до уроків і матеріалів, проходиш сама у своєму темпі. З куратором — плюс перевірка домашніх завдань, щотижневі зідзвони і супровід у чаті.' },
+    { q: 'Можна оплатити частинами?', a: 'Так, через Monobank доступна розстрочка до 3 платежів.' },
+    { q: 'Скільки місць лишилось?', a: 'На тариф з куратором — лише 10 місць на потік. Самостійний тариф без обмежень по кількості.' },
+    { q: 'Що робити, якщо виникнуть питання під час навчання?', a: 'На тарифі з куратором — пишеш в активний чат або чекаєш щотижневого зідзвону. Питання по конкретному проєкту теж можна обговорити там.' }
+  ];
+
+  setDesktop = () => this.setState({ isMobile: false });
+  setMobile = () => this.setState({ isMobile: true });
+  goTelegram = () => window.open(this.telegramUrl, '_blank');
+  toggleCases = () => this.setState(s => ({ showAllCases: !s.showAllCases }));
+  toggleModule = (e) => {
+    const idx = e.currentTarget.getAttribute('data-idx');
+    this.setState(s => ({ openModules: { ...s.openModules, [idx]: !s.openModules[idx] } }));
+  };
+  toggleFaq = (e) => {
+    const idx = e.currentTarget.getAttribute('data-idx');
+    this.setState(s => ({ openFaq: { ...s.openFaq, [idx]: !s.openFaq[idx] } }));
+  };
+
+  renderVals() {
+    const M = this.state.isMobile;
+    const v = (mob, desk) => (M ? mob : desk);
+
+    const S = {
+      page: { minHeight: '100vh', background: 'var(--cream)', fontFamily: 'var(--font-body)', letterSpacing: 'var(--tracking-body)', paddingTop: '64px' },
+
+      topbar: { position: 'fixed', top: 0, left: 0, right: 0, height: '64px', background: 'var(--charcoal)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 24px', zIndex: 100 },
+      wordmark: { font: 'italic 600 22px/1 var(--font-display)', color: 'var(--cream)' },
+      deviceToggle: { display: 'flex', background: 'rgba(255,255,255,0.08)', borderRadius: 'var(--radius-pill)', padding: '4px' },
+      toggleBtnDesktop: { padding: '8px 18px', borderRadius: 'var(--radius-pill)', font: 'var(--text-caption)', color: M ? 'var(--text-inverse-soft)' : 'var(--charcoal)', background: M ? 'transparent' : 'var(--cream)', cursor: 'pointer', transition: 'all var(--duration-standard) var(--ease-standard)' },
+      toggleBtnMobile: { padding: '8px 18px', borderRadius: 'var(--radius-pill)', font: 'var(--text-caption)', color: M ? 'var(--charcoal)' : 'var(--text-inverse-soft)', background: M ? 'var(--cream)' : 'transparent', cursor: 'pointer', transition: 'all var(--duration-standard) var(--ease-standard)' },
+
+      frame: { width: v('390px', '100%'), maxWidth: v('390px', '1440px'), margin: '0 auto', background: 'var(--cream)', boxShadow: v('0 0 0 1px var(--border-subtle), 0 24px 64px rgba(0,0,0,0.15)', 'none'), transition: 'width var(--duration-standard) var(--ease-standard)' },
+
+      hero: { display: 'flex', flexDirection: v('column', 'row'), alignItems: 'center', gap: v('32px', '64px'), padding: v('48px 24px', '96px'), maxWidth: '1280px', margin: '0 auto' },
+      heroText: { flex: v('none', '1'), width: '100%', display: 'flex', flexDirection: 'column', alignItems: v('center', 'flex-start'), textAlign: v('center', 'left'), gap: '20px' },
+      heroTitle: { font: `italic 700 ${v('34px/1.15', '58px/1.08')} var(--font-display)`, letterSpacing: 'var(--tracking-display)', color: 'var(--charcoal)', margin: 0 },
+      heroSubtitle: { font: 'var(--text-body-lg)', color: 'var(--text-secondary)', margin: 0, maxWidth: '520px' },
+      heroBtn: { marginTop: '4px' },
+      heroMeta: { font: 'var(--text-caption)', color: 'var(--text-tertiary)', textTransform: 'uppercase', letterSpacing: '0.04em' },
+      heroImageWrap: { width: v('100%', '440px'), flexShrink: 0 },
+      heroImage: { width: '100%', aspectRatio: v('4/3', '3/4'), display: 'block', objectPosition: 'center 20%' },
+
+      about: { display: 'flex', flexDirection: v('column', 'row'), gap: v('32px', '80px'), alignItems: 'center', padding: v('64px 24px', '96px'), maxWidth: '1280px', margin: '0 auto' },
+      aboutImageWrap: { width: v('100%', '420px'), flexShrink: 0 },
+      aboutImage: { width: '100%', aspectRatio: '4/5', display: 'block', objectPosition: 'center 15%' },
+      aboutText: { flex: 1, display: 'flex', flexDirection: 'column', gap: '18px' },
+      bodyText: { font: 'var(--text-body-md)', color: 'var(--text-secondary)', margin: 0 },
+      bodyTextAccent: { font: 'italic 500 18px/1.5 var(--font-display)', color: 'var(--burgundy)', margin: 0 },
+      statRow: { display: 'flex', gap: v('24px', '40px'), marginTop: '8px', flexWrap: 'wrap' },
+
+      pain: { background: 'var(--burgundy)', padding: v('64px 24px', '96px'), display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '40px' },
+      painList: { display: 'flex', flexDirection: 'column', gap: '16px', width: '100%', maxWidth: '720px' },
+      painItem: { font: v('500 16px/1.5 var(--font-body)', '500 19px/1.5 var(--font-body)'), color: 'var(--cream)', padding: '18px 24px', background: 'var(--surface-card-on-inverse)', borderRadius: 'var(--radius-md)', borderLeft: 'none' },
+
+      fit: { padding: v('64px 24px', '96px'), maxWidth: '1280px', margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '40px' },
+      fitGrid: { display: 'grid', gridTemplateColumns: v('1fr', 'repeat(3, 1fr)'), gap: '24px', width: '100%' },
+      fitCard: { background: 'var(--surface-card)', borderRadius: 'var(--radius-lg)', padding: '32px 28px', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column', gap: '12px' },
+      fitCardTitle: { font: 'italic 600 22px/1.2 var(--font-display)', color: 'var(--burgundy)' },
+      fitCardText: { font: 'var(--text-body-md)', color: 'var(--text-secondary)' },
+
+      program: { padding: v('64px 24px', '96px'), maxWidth: '900px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '32px' },
+      moduleList: { display: 'flex', flexDirection: 'column', gap: '2px' },
+      moduleRow: { borderBottom: '1px solid var(--border-subtle)', padding: '18px 4px', cursor: 'pointer' },
+      moduleHead: { display: 'grid', gridTemplateColumns: v('28px 1fr auto 20px', '40px 1fr auto 20px'), alignItems: 'center', gap: '12px' },
+      moduleNum: { font: 'italic 600 20px/1 var(--font-display)', color: 'var(--burgundy)' },
+      moduleTitle: { font: v('600 15px/1.3 var(--font-body)', '600 18px/1.3 var(--font-body)'), color: 'var(--charcoal)' },
+      moduleLessons: { font: 'var(--text-caption)', color: 'var(--text-tertiary)', whiteSpace: 'nowrap' },
+      moduleChevron: { font: '16px/1 var(--font-body)', color: 'var(--text-tertiary)' },
+      moduleBody: { font: 'var(--text-body-sm)', color: 'var(--text-secondary)', padding: v('12px 0 0 40px', '12px 0 0 52px') },
+
+      cases: { padding: v('64px 24px', '96px'), maxWidth: '1280px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '32px' },
+      caseGrid: { display: 'grid', gridTemplateColumns: v('1fr 1fr', 'repeat(4, 1fr)'), gap: v('12px', '20px') },
+      caseCard: { display: 'block', background: 'var(--surface-card)', borderRadius: 'var(--radius-md)', padding: v('20px 16px', '28px 22px'), boxShadow: 'var(--shadow-sm)', transition: 'transform var(--duration-standard) var(--ease-standard)' },
+      caseCardStat: { font: `italic 700 ${v('20px/1.2', '24px/1.2')} var(--font-display)`, color: 'var(--burgundy)', marginBottom: '6px' },
+      caseCardName: { font: '600 14px/1.3 var(--font-body)', color: 'var(--charcoal)' },
+      caseCardIg: { font: 'var(--text-caption)', color: 'var(--text-tertiary)', marginTop: '10px' },
+      showMoreWrap: { display: 'flex', justifyContent: 'center', marginTop: '8px' },
+
+      midCta: { display: 'flex', justifyContent: 'center', padding: v('40px 24px', '48px') },
+
+      pricing: { background: 'var(--burgundy)', padding: v('64px 24px', '96px'), display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '40px' },
+      pricingGrid: { display: 'grid', gridTemplateColumns: v('1fr', '1fr 1fr'), gap: '24px', width: '100%', maxWidth: '900px' },
+      priceCard: { background: 'var(--surface-card-on-inverse)', borderRadius: 'var(--radius-lg)', padding: '32px 28px', display: 'flex', flexDirection: 'column', gap: '14px', border: '1px solid var(--border-inverse)' },
+      priceCardFeatured: { background: 'var(--cream)', borderRadius: 'var(--radius-lg)', padding: '32px 28px', display: 'flex', flexDirection: 'column', gap: '14px', boxShadow: 'var(--shadow-md)' },
+      priceName: { font: 'italic 600 24px/1.2 var(--font-display)', color: 'var(--cream)' },
+      priceNameFeatured: { font: 'italic 600 24px/1.2 var(--font-display)', color: 'var(--burgundy)' },
+      priceValue: { font: '700 36px/1 var(--font-body)', color: 'var(--cream)' },
+      priceValueFeatured: { font: '700 36px/1 var(--font-body)', color: 'var(--burgundy)' },
+      priceDesc: { font: 'var(--text-body-sm)', color: 'var(--text-inverse-soft)', flex: 1 },
+      priceDescFeatured: { font: 'var(--text-body-sm)', color: 'var(--text-secondary)', flex: 1 },
+      priceBtnOutline: { width: '100%', borderColor: 'var(--cream)', color: 'var(--cream)' },
+      priceBtnInverse: { width: '100%' },
+      pricingFooter: { font: 'var(--text-caption)', color: 'var(--text-inverse-soft)', textAlign: 'center' },
+
+      faq: { padding: v('64px 24px', '96px'), maxWidth: '800px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '32px' },
+      faqList: { display: 'flex', flexDirection: 'column' },
+      faqRow: { borderBottom: '1px solid var(--border-subtle)', padding: '20px 4px', cursor: 'pointer' },
+      faqQ: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', font: v('600 15px/1.4 var(--font-body)', '600 17px/1.4 var(--font-body)'), color: 'var(--charcoal)' },
+      faqChevron: { font: '16px/1 var(--font-body)', color: 'var(--burgundy)', flexShrink: 0 },
+      faqA: { font: 'var(--text-body-sm)', color: 'var(--text-secondary)', padding: '12px 0 0' },
+
+      finalCta: { position: 'relative', minHeight: v('460px', '520px'), display: 'flex', alignItems: 'flex-end', justifyContent: 'center', overflow: 'hidden' },
+      finalCtaBgWrap: { position: 'absolute', inset: 0 },
+      finalCtaBg: { width: '100%', height: '100%', display: 'block', objectPosition: 'center 10%' },
+      finalCtaOverlay: { position: 'absolute', inset: 0, background: 'rgba(127,7,19,0.15)' },
+      finalCtaContent: { position: 'relative', zIndex: 2, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '28px', padding: '24px', paddingBottom: '48px', textAlign: 'center' },
+
+      footer: { background: 'var(--charcoal)', padding: v('32px 24px', '40px 96px'), display: 'flex', flexDirection: v('column', 'row'), alignItems: 'center', justifyContent: 'space-between', gap: '16px' },
+      footerWordmark: { font: 'italic 600 20px/1 var(--font-display)', color: 'var(--cream)' },
+      footerLinks: { display: 'flex', gap: '20px' },
+      footerLink: { font: 'var(--text-body-sm)', color: 'var(--cream)' },
+      footerLegal: { font: 'var(--text-caption)', color: 'var(--text-inverse-soft)' }
+    };
+
+    const visibleCasesRaw = this.state.showAllCases ? this.casesData : this.casesData.filter(c => c.featured);
+    const modules = this.modulesData.map((m, i) => ({
+      title: m.title,
+      numLabel: String(i + 1).padStart(2, '0'),
+      lessonsLabel: m.lessons + ' ур.',
+      desc: m.desc,
+      open: !!this.state.openModules[i],
+      chevron: this.state.openModules[i] ? '−' : '+'
+    }));
+    const faqItems = this.faqData.map((f, i) => ({
+      q: f.q, a: f.a,
+      open: !!this.state.openFaq[i],
+      chevron: this.state.openFaq[i] ? '−' : '+'
+    }));
+
+    return {
+      S,
+      painPoints: this.painPoints,
+      fitCards: this.fitCardsData,
+      modules,
+      visibleCases: visibleCasesRaw,
+      hasMoreCases: !this.state.showAllCases,
+      casesToggleLabel: this.state.showAllCases ? 'Згорнути' : 'Показати ще',
+      faqItems,
+      telegramUrl: this.telegramUrl,
+      setDesktop: this.setDesktop,
+      setMobile: this.setMobile,
+      goTelegram: this.goTelegram,
+      toggleCases: this.toggleCases,
+      toggleModule: this.toggleModule,
+      toggleFaq: this.toggleFaq
+    };
+  }
+}
+
+</script>
+</body>
+</html>

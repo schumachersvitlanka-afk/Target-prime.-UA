@@ -1,0 +1,48 @@
+/* Svitlana Schumacher — color tokens
+   Source: Стилістика.pdf — 3 brand colors:
+   #F6F5E8 cream  — primary color for backgrounds, text plates
+   #424242 charcoal — color for text & elements
+   #7F0713 burgundy — accent color, also usable for backgrounds
+*/
+:root {
+  /* base palette */
+  --cream: #F6F5E8;
+  --cream-rgb: 246, 245, 232; /* @kind other */
+  --charcoal: #424242;
+  --charcoal-rgb: 66, 66, 66; /* @kind other */
+  --burgundy: #7F0713;
+  --burgundy-rgb: 127, 7, 19; /* @kind other */
+
+  /* derived shades (oklch-adjusted, kept in-family) */
+  --burgundy-dark: #5C050D;   /* pressed / deep accent */
+  --burgundy-light: #A32234;  /* hover tint on dark surfaces */
+  --charcoal-soft: #6E6E68;   /* secondary text on cream */
+  --charcoal-faint: #9A9A93;  /* tertiary text, placeholders */
+  --cream-dim: #EAE8D8;       /* subtle surface step-down from cream */
+  --white: #FFFFFF;
+
+  /* semantic surfaces */
+  --surface-page: var(--cream);
+  --surface-page-dim: var(--cream-dim);
+  --surface-inverse: var(--burgundy);
+  --surface-card: var(--white);
+  --surface-card-on-inverse: rgba(255, 255, 255, 0.06);
+
+  /* semantic text */
+  --text-primary: var(--charcoal);
+  --text-secondary: var(--charcoal-soft);
+  --text-tertiary: var(--charcoal-faint);
+  --text-inverse: var(--cream);
+  --text-inverse-soft: rgba(var(--cream-rgb), 0.72);
+  --text-accent: var(--burgundy);
+
+  /* semantic accents / actions */
+  --accent: var(--burgundy);
+  --accent-hover: var(--burgundy-dark);
+  --accent-on-inverse: var(--cream);
+
+  /* borders */
+  --border-subtle: rgba(var(--charcoal-rgb), 0.14);
+  --border-strong: rgba(var(--charcoal-rgb), 0.32);
+  --border-inverse: rgba(var(--cream-rgb), 0.24);
+}
